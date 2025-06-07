@@ -4,10 +4,8 @@ from .models import Subscriber, User
 from unfold.admin import ModelAdmin
 
 from django.contrib import admin
-from django.contrib.auth.models import Group, User
+from django.contrib.auth.models import Group
 from unfold.decorators import display
-
-# Сделал импорты поприятнее
 
 
 @admin.register(User)
